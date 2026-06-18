@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+
+{% block title %}{{ config.title }}{% endblock title %}
+
+{% block content %}
+<div class="icon-wrap">
+  <img src="{{ get_url(path='icon-tr.png') }}" alt="" class="icon">
+</div>
+{{ section.content | safe }}
+<script>
+  (function () {
+    const ageDisplay = document.getElementById("age");
+
+    // Oct 26, 2004, UTC+5:30
+    const birthTime = new Date(Date.UTC(2004, 9, 26, 19, 59, 0));
+
+    function updateAge() {
+      const now = new Date();
+      const diff = now - birthTime;
+
+      const years = Math.floor(
+        diff / (1000 * 60 * 60 * 24 * 365.2425),
+      );
+      const remainingAfterYears =
+        diff - years * (1000 * 60 * 60 * 24 * 365.2425);
+
+      const days = Math.floor(
+        remainingAfterYears / (1000 * 60 * 60 * 24),
+      );
+      const remainingAfterDays =
+        remainingAfterYears - days * (1000 * 60 * 60 * 24);
+
+      const seconds = remainingAfterDays / 1000;
+
+      ageDisplay.textContent = `${years} years, ${days} days, ${seconds.toFixed(1)} seconds`;
+    }
+
+    updateAge();
+    setInterval(updateAge, 33);
+  })();
+</script>
+{% endblock content %}
