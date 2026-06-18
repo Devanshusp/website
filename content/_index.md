@@ -3,7 +3,7 @@ title = "Devanshu"
 +++
 
 <span id="age"></span> old.<br>
-Currently at <a href="https://replit.com" target="_blank" rel="noopener">Replit</a> building Agents. Previously at <a href="https://www.nvidia.com" target="_blank" rel="noopener">NVIDIA</a>.<br>
+Currently building Agents at <a href="https://replit.com" target="_blank" rel="noopener">Replit</a>. Previously at <a href="https://www.nvidia.com" target="_blank" rel="noopener">NVIDIA</a>.<br>
 Studied Computer Science and Statistics at Grinnell College.
 
 <hr>
